@@ -1,0 +1,21 @@
+{
+  "_comment": "오프라인 Mock 구성. 단가는 가상값이며 실제 공급자 가격이 아니다. Mock 결과는 품질 지표가 아니다.",
+  "reference": {
+    "id": "mock-reference", "type": "mock", "family": "mock-ref", "profile": "context_reader",
+    "price": {"in_per_1k_krw": 0.2, "cached_in_per_1k_krw": 0.02, "out_per_1k_krw": 0.8,
+              "source_url": "mock://가상단가", "checked_at": "2026-12-14"}
+  },
+  "candidates": [
+    {"id": "mock-context-reader", "type": "mock", "family": "mock-a", "profile": "context_reader",
+     "price": {"in_per_1k_krw": 0.3, "cached_in_per_1k_krw": 0.03, "out_per_1k_krw": 1.2,
+               "source_url": "mock://가상단가", "checked_at": "2026-12-14"}},
+    {"id": "mock-window-only", "type": "mock", "family": "mock-b", "profile": "window_only", "window_messages": 6,
+     "base_ttft_ms": 250,
+     "price": {"in_per_1k_krw": 0.1, "cached_in_per_1k_krw": 0.01, "out_per_1k_krw": 0.4,
+               "source_url": "mock://가상단가", "checked_at": "2026-12-14"}},
+    {"id": "mock-noisy", "type": "mock", "family": "mock-c", "profile": "noisy", "noise_rate": 0.3,
+     "base_ttft_ms": 900,
+     "price": {"in_per_1k_krw": 0.5, "cached_in_per_1k_krw": 0.05, "out_per_1k_krw": 2.0,
+               "source_url": "mock://가상단가", "checked_at": "2026-12-14"}}
+  ]
+}

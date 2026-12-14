@@ -27,3 +27,9 @@ planner(PRD) → designer(플로우/화면) → developer(설계·구현) → qa
 - 문서는 한국어로 쓴다.
 - 비밀키는 커밋하지 않는다.
 - 외부 수치에는 출처를 단다.
+
+## 코드 구조
+- `harness/`: 장기 기억 평가 하네스 (Python). 명세는 `docs/qa/memory-eval-spec.md`, 시나리오는 `qa/evals/memory/`
+  - 테스트: `cd harness && python3 -m unittest discover -s tests`
+  - 실행 (Mock, API 키 불필요): `cd harness && python3 -m memeval run --auto`
+- 아키텍처와 스택 제안: `docs/tech/architecture.md`

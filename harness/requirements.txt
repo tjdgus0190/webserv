@@ -1,0 +1,2 @@
+# memeval 런타임 의존성: 없음 (Python 3.10+ 표준 라이브러리만 사용)
+# 테스트도 표준 unittest로 돈다. pytest를 쓰고 싶으면 requirements-dev.txt 참고.

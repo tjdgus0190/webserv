@@ -1,0 +1,19 @@
+{
+  "_comment": "W2 실제 후보 구성 예시(템플릿). 모델 ID·엔드포인트·단가는 결정 시점에 공급자 문서로 채운다. API 키 값은 절대 넣지 말고 api_key_env에 환경변수 이름만 적는다. 단가는 출처 URL과 조회일을 함께 기록한다.",
+  "reference": {
+    "id": "reference-commercial", "type": "anthropic_stub", "family": "<공급자X 계열>", "model": "<기준 이력 모델 ID>",
+    "api_key_env": "MEMEVAL_REFERENCE_API_KEY",
+    "price": {"in_per_1m_usd": 0, "out_per_1m_usd": 0, "fx_krw_per_usd": 0, "source_url": "<가격표 URL>", "checked_at": "<YYYY-MM-DD>"}
+  },
+  "candidates": [
+    {"id": "open-a", "type": "openai_compatible", "family": "<오픈 모델 계열 A>", "model": "<호스팅 업체의 모델 ID>",
+     "base_url_env": "MEMEVAL_OPEN_A_BASE_URL", "api_key_env": "MEMEVAL_OPEN_A_API_KEY", "supports_seed": true,
+     "price": {"in_per_1m_usd": 0, "out_per_1m_usd": 0, "fx_krw_per_usd": 0, "source_url": "<가격표 URL>", "checked_at": "<YYYY-MM-DD>"}},
+    {"id": "open-b", "type": "openai_compatible", "family": "<오픈 모델 계열 B>", "model": "<호스팅 업체의 모델 ID>",
+     "base_url_env": "MEMEVAL_OPEN_B_BASE_URL", "api_key_env": "MEMEVAL_OPEN_B_API_KEY",
+     "price": {"in_per_1m_usd": 0, "out_per_1m_usd": 0, "fx_krw_per_usd": 0, "source_url": "<가격표 URL>", "checked_at": "<YYYY-MM-DD>"}},
+    {"id": "commercial-c", "type": "anthropic_stub", "family": "<공급자Y 계열>", "model": "<상용 모델 ID>",
+     "api_key_env": "MEMEVAL_COMMERCIAL_C_API_KEY",
+     "price": {"in_per_1m_usd": 0, "out_per_1m_usd": 0, "fx_krw_per_usd": 0, "source_url": "<가격표 URL>", "checked_at": "<YYYY-MM-DD>"}}
+  ]
+}

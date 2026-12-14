@@ -1,0 +1,18 @@
+{
+  "type": "baseline",
+  "name": "baseline-v0",
+  "recent_window_tokens": 1500,
+  "min_recent_turns": 4,
+  "pinned_token_budget": 300,
+  "note_token_budget": 500,
+  "vector_top_k": 4,
+  "vector_token_budget": 400,
+  "vector_min_score": 0.2,
+  "summary_token_budget": 400,
+  "summary_every_n_turns": 20,
+  "summary_snippet_chars": 40,
+  "note_cap": {"free": 20, "subscription": 60},
+  "delete_redacts_window": false,
+  "minor_auto_extraction": "non_sensitive_only",
+  "est_sheet_system_tokens": 900
+}

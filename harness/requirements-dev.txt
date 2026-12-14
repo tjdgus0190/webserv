@@ -1,0 +1,2 @@
+# 선택 사항. 테스트는 `python3 -m unittest`로도 돈다.
+pytest>=8

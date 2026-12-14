@@ -1,0 +1,25 @@
+# 비밀 정보: 절대 커밋 금지
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 평가 하네스 산출물 (결과는 산출물 저장소에 보관, 저장소에는 요약만 수동으로)
+harness/runs/
+harness/.sealed/
+*.sealed_key.json
+harness/fillers_mock/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS·에디터
+.DS_Store
+.idea/
+.vscode/
