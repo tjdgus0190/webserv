@@ -33,3 +33,5 @@ planner(PRD) → designer(플로우/화면) → developer(설계·구현) → qa
   - 테스트: `cd harness && python3 -m unittest discover -s tests`
   - 실행 (Mock, API 키 불필요): `cd harness && python3 -m memeval run --auto`
 - 아키텍처와 스택 제안: `docs/tech/architecture.md`
+- `ai-village/`: 솔바람 마을 — AI 주민과 유대를 쌓는 1인칭 3D 정착 게임 프로토타입 (FastAPI + three.js + Ollama). 별도 프로젝트이며 상세 지침은 `ai-village/CLAUDE.md`
+  - 실행 (Ollama 없이): `cd ai-village && LLM_MODE=mock python3 server.py` → http://localhost:8000
